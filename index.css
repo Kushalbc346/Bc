@@ -1,0 +1,580 @@
+* {
+  margin: 0;
+  padding: 0;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: auto;
+  flex-flow: row;
+  
+}
+
+body {
+  
+  background-color: rgb(116, 139, 227);
+  background-size:cover;
+  background-position: center;
+  box-sizing: border-box;
+  height:100vh;
+}
+
+#nav {
+  display: flex;
+  margin:auto;
+  background-color: rgb(119, 149, 107);
+  height:100px;  
+  justify-content: center;
+  text-align: center;
+  border-bottom: 5px solid rgb(254, 254, 254);
+  
+  }
+
+  #nav:hover {
+    display: flex;
+    margin: auto;
+    background-color: rgb(150, 168, 95);
+    height: 111px;
+    justify-content: center;
+    text-align: center;
+    border-bottom: 8px double rgb(226, 255, 4);
+}
+
+.kushal {
+  color:wheat;
+  text-shadow: 0px -7px 6px blue, 0px 7px 6px red;
+  font-size: 77px;
+  margin-left: 80px;
+  margin-top: 0px;
+  font-weight: bolder;
+  font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+ 
+}
+
+.kushal:hover {
+    font-size: 88px;
+    color: white;
+    text-shadow: 0px -7px 3px red, 0px 7px 3px blue;
+    
+     animation-name: kushal;
+  animation-duration: 5s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count:infinite;
+  animation-direction: alternate;
+}
+
+.kushal:active {
+  color: red;
+  text-shadow: 0px -7px 2px white, 0px 7px 2px black;
+}
+
+.ku {
+  text-decoration: none;
+}
+#list {
+  display: flex;
+  list-style: none;
+  text-align: center;
+  padding: 0;
+  justify-content: center;
+  margin-top: 40px;
+  
+}
+#list li {
+  margin: 0 70px;
+}
+
+.links {
+  color:rgb(0, 42, 251);
+  background-color: rgb(203, 248, 3);
+  font-size: 16px;
+  text-decoration: none;
+  font-family:Georgia, 'Times New Roman', Times, serif;
+  text-transform: uppercase;
+  font-weight:bolder;
+  border-radius: 40px;
+ border: 2px solid rgb(238, 107, 7);
+ border-top-width: 5px;
+ border-left-width: 5px;
+ border-right-width: 5px;
+ border-bottom-width: 5px;
+ padding: 11px 11px 11px 11px;
+ box-shadow: 7px 7px 11px rgb(19, 49, 183);
+ 
+}
+
+.links:hover {
+  font-size: 22px;
+    color: black;
+    text-shadow: 2px -2px 2px rgb(30, 255, 0), 3px -5.5px 3.3px blue;
+    background-color: wheat;
+    border: 5px solid rgb(0, 0, 0);
+}
+
+.links:active {
+  color: white;
+  text-shadow: 4px -4px 1px blue;
+  background-color: yellow;
+  border: 5px solid rgb(255, 0, 0);
+}
+
+.searchbar {
+  margin-top: -20px;
+  display: flex;
+  margin-right:5px; 
+  height: 80px;
+  margin-top: 10px;
+}
+.search {
+  color: rgb(16, 16, 16);
+  background-color:rgb(255, 255, 255);
+  width: 200px;
+  font-size: 22px;
+  padding: 7px 10px 10px 10px;
+  text-align: left;
+  border-radius: 50%;
+  font-weight: 1px;
+  text-align: center;
+  border: 5px solid rgb(255, 1, 1);
+  box-shadow: 4px 3px 11px white;
+}
+.search:hover{
+  color: blue;
+  background-color: rgb(0, 255, 17);
+  width: 222px;
+  font-size: 20px;
+  border-radius: 50%;
+  border: 5px solid black;
+  box-shadow: 4px 7px 11px greenyellow;
+}
+
+.fa{
+  font-size: 44px;
+  color:black;
+  padding:10px 10px 10px 10px;
+  text-shadow: -4px -3px 4px orange;
+  margin-top: 10px;
+}
+
+.fa:hover{
+  font-size: 50px;
+  color:brown;
+  text-shadow: -4px -3px 4px blue;
+  animation-name: search;
+  animation-duration: 10s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+main {
+  margin-left: 50px;
+  margin-top: 77px;
+}
+
+.web {
+   color: rgb(13, 13, 13);
+   font-size: 44px;
+   text-shadow: 3px 3px 1px rgb(255, 0, 0);
+   width: 350px;
+}
+.web:hover{
+  font-size: 55px;
+    color: rgb(228, 253, 0);
+    text-shadow: 3px 3px 1px rgb(255, 0, 0), 0px 7px 6px blue;
+    width: 350px;
+  }
+
+.web:active{
+  font-size: 55px;
+  color:rgb(151, 69, 10);
+  text-shadow: 3px 3px 1px rgb(0, 191, 255);
+}
+strong {
+  color: rgb(13, 255, 0);
+  text-shadow: 3px 3px 1px rgb(250, 0, 179);
+  
+}
+
+strong:hover{
+  font-size: 55px;
+  color: black;  
+  width: 450px;
+
+}
+
+strong:active{
+  font-size: 55px;
+  color: rgb(192, 189, 89);
+  text-shadow: 3px 3px 1px red, 0px 7px 0px blue;
+}
+
+.lorem {
+  color:rgb(0, 0, 0);
+  font-size: 33px;
+  font-family:'Times New Roman', Times, serif;
+  width: 400px;
+  text-shadow: 3px 2px 1px greenyellow;
+  letter-spacing: 1px;
+}
+.lorem:hover {
+  color: white;
+  font-size: 36px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  width: 400px;
+  text-shadow: 3px 2px 1px red;
+
+}
+
+.join {
+  background-color: rgb(255, 81, 0);
+  color: black;
+  width: 150px;
+  height: 50px;
+  border-radius: 11px;
+  font-size:30px;
+  border: 4px solid rgb(3, 36, 251);
+  box-shadow: 7px 7px 5px blue;
+  margin-left: 40px;
+  
+  
+}
+.join:hover{
+  background-color: rgb(181, 199, 19);
+  border: 4px solid rgb(250, 5, 5);
+  transform: translateY(-11px);
+  transform: translateX(11px);
+  height: 55px;
+  font-size: 30px;
+  transform: skewX(-22deg);
+  box-shadow: 7px 7px 5px red;
+  
+  
+}
+
+.join:active {
+  background-color: white;
+  border: 4px solid black;
+}
+.us {
+  color: rgb(6, 247, 247);
+  text-decoration: none;
+  font-size: 30px;
+  font-weight: bolder;  
+  text-shadow: -2px 4px 0px rgb(9, 9, 9);
+}
+
+.us:hover{
+  font-size: 35px;
+    color: rgb(25, 0, 255);
+    text-shadow: 0px -4.5px 3px rgb(253, 255, 253), 0px 4.5px 3px rgb(246, 15, 3);
+}
+
+.us:active{
+  color: black;
+  text-shadow: 0px -5px 3px red;
+}
+
+
+aside {
+  background-color: rgb(0, 0, 0, 0.9);
+  height: 570px;
+  width: 400px;
+  float: right;
+  text-align: center;
+  justify-content: right;
+  margin-right: 77px;
+  border-radius: 20px;
+  margin-top: -700px;
+  border: 7px double rgb(246, 255, 0);
+  box-shadow: -20px 20px 22px rgb(28, 42, 27);
+  
+}
+
+aside:hover{
+  border: 7px double red;
+  box-shadow: -7px -7px 30px rgb(241, 44, 44), 7px 7px 30px red;
+  }
+
+aside:active{
+  border:7px double white;
+}
+
+h2 {
+  color: black;
+  background-color: rgb(66, 222, 13);
+  width: 120px;
+  font-size: 25px;
+  justify-content: center;
+  text-align: center;
+  margin-left: 125px;
+  margin-top: 22px;
+  border-radius:33px;
+  padding: 10px 10px 10px 10px;
+  border: 5px solid rgb(111, 0, 255);
+  box-shadow: 3px 5px 20px rgb(121, 20, 167), -3px -5px 20px rgb(121, 20, 167);
+}
+
+h2:hover{
+  background-color: rgb(197, 169, 252);
+  color: rgb(171, 249, 55);
+  font-size: 33px;
+  border: 5px solid white;
+  text-shadow: -3px -2.5px 3px rgb(255, 0, 0);
+  box-shadow: 3px 5px 20px rgb(100, 23, 255), -3px -5px 20px rgb(100, 23, 255);
+}
+
+h2:active{
+  color: black;
+  text-shadow: -3px -2.5px 3px red; 
+  background-color: olive;
+}
+
+
+.loginhere {
+              margin-left: 33px;
+              width: 150px;
+              color: white;
+              font-size: 30px;
+              
+              
+}
+
+.email {
+  font-size: 16px;
+  color:rgb(60, 2, 251);
+  font-weight: bolder;
+  height: 30px;
+  padding-left: 11px;
+  background-color: rgb(0, 0, 0, 0.9);
+  border: none;
+  border-bottom: 2px solid rgb(241, 234, 234);
+  margin-top: 30px;
+}
+
+.password {
+  font-size: 16px;
+  color:rgb(60, 2, 251);
+  font-weight: bolder;
+  height: 30px;
+  padding-left: 11px;
+  background-color: rgb(0, 0, 0, 0.9);
+  border: none;
+  border-bottom: 2px solid rgb(241, 234, 234);
+  margin-top: 10px;
+}
+
+.login {
+        font-size: 30px;
+        color: rgb(17, 17, 17);
+        background-color: rgb(0, 255, 157);
+        width: 250px;
+        border-radius: 11px;
+        text-align: center;
+        justify-content: center;
+        border: 5px solid rgb(255, 72, 0);
+        margin-top: 30px;
+        padding: 7px;
+        text-shadow: 5px 3px 1px rgb(180, 5, 5);
+        box-shadow: 5px 5px 10px rgb(181, 246, 3);
+        
+        
+}
+.login:hover{
+  font-size: 40px;
+  color: red;
+  border: 5px solid blue;
+  background-color: rgb(174, 99, 255);
+  text-shadow: 4px 3px 1px white;
+  border-radius: 100px;
+}
+
+.login:active {
+  color: green;
+  text-shadow: 4px 3px 1px greenyellow;
+  background-color: white;
+}
+
+.log {
+  color: black;
+  text-decoration: none;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  
+}
+
+.do {
+  color: white;
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.up {
+  color: rgb(89, 255, 0);
+  font-size: 25px;
+  font-weight: bolder;
+  text-decoration: none;
+  text-shadow: 3px 3px 1px red;
+}
+
+.up:hover{
+  font-size: 44px;
+  color: rgb(103, 94, 94);
+  text-shadow: 3px 3px 1px red;
+}
+
+.up:active{
+  color: greenyellow;
+  text-shadow: 3px 3px 1px red;      
+}
+
+p {
+  color: white;
+  font-size: 22px;
+}
+
+.icone {
+   margin: 10px;
+   font-size: 33px;
+   justify-content: center;
+   
+   }
+
+   .fa-brands{
+     color: white;
+     padding: 10px 10px 10px 10px;
+     background-color: rgb(157, 0,255);
+     border: 7px double rgb(0, 255, 166);
+     border-radius: 50%;
+     height: 33px;
+     width: 33px;
+   }
+
+   .fa-brands:hover{
+    color: red;
+    background-color: white;
+    border-radius: 50%;
+    border: 7px double black;
+    transform: translateY(-10px);
+    animation-name: logo;
+    animation-duration: 3s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    
+
+   }
+   .fa-brands:active{
+    color: white;
+      background-color: rgb(4, 228, 253);
+   }
+
+   .fa-solid {
+     color: white;
+     padding: 10px 10px 10px 10px;
+     background-color: rgb(157, 0, 255);
+     border-radius: 50%;
+     border: 7px double rgb(0, 255, 166);
+     height: 33px;
+     width: 33px;
+     }
+
+     .fa-solid:hover{
+      color: red;
+    background-color: white;
+    border-radius: 50%;
+    border: 7px double black;
+    transform: translateY(-10px);
+    animation-name: logo;
+    animation-duration: 3s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+     }
+ 
+    .fa-solid:active {
+      color: white;
+      background-color: rgb(4, 228, 253);
+    }
+     
+  marquee{
+    color: rgb(0, 0, 0);
+    font-size: 33px;
+    font-family: "Rye",serif;
+    font-style: italic;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-shadow: 3px 3px 2px red;
+
+  }
+
+  marquee:hover{
+    color:rgb(0, 225, 255);
+    font-size: 40px;
+    font-style: normal;
+    margin-top: 50px;
+    overflow: hidden;
+    animation-name: marquee;
+    animation-timing-function:steps(10);
+    animation-duration: 22s;
+    animation-iteration-count: infinite;
+    text-shadow: -3px -3px 0px yellow, 3px 3px 3px red;
+  }
+    
+  .bold{
+    color: blue;
+    font-size: 33px;
+    text-shadow: 3px 4px 2px yellow;
+  }
+
+@keyframes kushal{
+  0%{
+     scale: .7;
+    transform: rotate(0);
+     color: white;
+     
+     
+  }
+  
+  100%{
+    scale: 1;
+    transform: rotate(360deg);
+    color: black;
+    
+  }
+
+}
+
+@keyframes logo {
+  0%{
+    scale: .7;
+    transform: rotate(0);
+  }
+
+  100%{
+    scale: 1.2;
+    transform: rotate(360deg);
+  }
+}
+
+ @keyframes search {
+ 0% {
+  scale: .9;
+  transform: rotate(0);
+ }
+
+ 100%{
+  scale: 1.3;
+  transform: rotate(360deg);
+ }
+ }
+
+ @keyframes marquee{
+  
+  33.9%{
+    color: blue;
+  }
+  
+  66.9%{
+    color:red;
+  }
+  99.9%{
+      color: black;
+  }
+ }
